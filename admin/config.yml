@@ -1,0 +1,20 @@
+backend:
+  name: git-gateway
+  branch: main # Ellenőrizd, hogy main vagy master a fő ágad!
+
+media_folder: "assets/img/posts"
+public_folder: "/assets/img/posts"
+
+collections:
+  - name: "posts"
+    label: "Posztok"
+    folder: "_posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - {label: "Cím", name: "title", widget: "string"}
+      - {label: "Leírás", name: "description", widget: "string"}
+      - {label: "Dátum", name: "date", widget: "datetime"}
+      - {label: "Kategóriák", name: "categories", widget: "list", default: ["Blog"]}
+      - {label: "Címkék", name: "tags", widget: "list"}
+      - {label: "Tartalom", name: "body", widget: "markdown"}
