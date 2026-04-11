@@ -1,7 +1,7 @@
 ---
 title: "A GPT-2 pillanat..."
 date: 2026-04-09
-categories: [AI, Esszé]
+categories: [AI]
 tags: [llm, anthropic]
 ---
 ...és a Mythos-modell közzétételének dilemmája
