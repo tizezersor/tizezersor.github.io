@@ -4,10 +4,10 @@ date: 2026-04-09
 categories: [AI, Esszé]
 tags: [llm, anthropic]
 ---
-...es a Mythos-modell közzétételének dilemmája
+...és a Mythos-modell közzétételének dilemmája
 
 
-A közvélekedés szerint az úgynevezett “ChatGPT-pillanat” szűkebb értelemben a ChatGPT-3.5 nyelvi modell 2022. november 30-i megjelenését jelenti: ez volt az a nap, amikor az OpenAI az akkori legújabb technológiáját nyilvánosságra hozta, és amely utólag a generatív mesterséges intelligencia robbanásszerű elterjedésének, népszerűségének egyik legemlékezetesebb 
+A közvélekedés szerint az úgynevezett “ChatGPT-pillanat” a ChatGPT-3.5 nyelvi modell 2022. november 30-i megjelenését jelenti: ez volt az a nap, amikor az OpenAI az akkori legújabb technológiáját nyilvánosságra hozta, és amely utólag a generatív mesterséges intelligencia robbanásszerű elterjedésének, népszerűségének egyik legemlékezetesebb 
 kiindulópontjának bizonyult. Nem a GPT-3.5 volt a legelső nagy nyelvi modell, de ez közvetítette a legmarkánsabb módon annak megtapasztalását, ami azóta a hétköznapok része lett: hogy az emberi felhasználó interaktív módon képes kommunikálni nagy nyelvi modellel.
 
 Hogy a nemrégiben bejelentett Anthropic-féle Mythos-modell hasonló fordulópontot fog-e jelenteni, egyelőre nem tudható. Egy szűkebb kört leszámítva a legtöbb felhasználó maximum közvetett értesülésekre, illetve az Anthropic által elkészített dokumentumokra hagyatkozhat, amikor a Mythos jövendőbeli hatásairól gondolkodik: ennek alapján a modell olyan szintű biztonságtechnikai kockázatokat rejt, hogy nem is tehető hozzáférhetővé a szélesebb felhasználói kör számára.
